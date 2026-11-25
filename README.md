@@ -1,16 +1,38 @@
-# React + Vite
+# Valentines
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A playful Valentine's Day web experiment from [AI Talent Labs](https://www.ai-talentlabs.com), built with React and Vite.
 
-Currently, two official plugins are available:
+Floating hearts, penguin artwork, a moving “No” button and a confetti celebration when “Yes” is selected.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+**[Try the live demo](https://valentines-ashy-pi.vercel.app)**
 
-## React Compiler
+## Run locally
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+git clone https://github.com/AI-Talentlabs/valentines.git
+cd valentines
+npm ci
+npm run dev
+```
 
-## Expanding the ESLint configuration
+## Build and preview
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm run build
+npm run preview
+```
+
+The production build is written to `dist/`. The project also includes `npm run lint` for the configured ESLint checks.
+
+## Project structure
+
+- `src/App.jsx` — interactions, floating hearts and confetti.
+- `src/index.css` — presentation and layout.
+- `src/assets/` — artwork used by the app.
+- `public/` — public assets.
+
+## More from AI Talent Labs
+
+Our main focus is **open-source skills and tools for creators**. Valentines sits alongside that work as an experiment.
+
+[Explore the creator tools](https://www.ai-talentlabs.com/open-source) · [CreatorSkills](https://github.com/AI-Talentlabs/creator-skills)
